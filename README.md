@@ -5,11 +5,11 @@
 [![wakatime](https://wakatime.com/badge/user/1fa18f0b-1bc6-41da-9b44-171a230e4ec3.svg)](https://wakatime.com/@1fa18f0b-1bc6-41da-9b44-171a230e4ec3)
 
 <!--START_SECTION:waka-->
-**All Time** · 431 hrs 32 mins total
+**All Time** · 439 hrs 43 mins total
 
 ```txt
-Other       303 hrs 51 mins█████████████████░░░░░░░  70.41 %
-JavaScript  109 hrs 16 mins██████░░░░░░░░░░░░░░░░░░  25.32 %
-PowerShell  18 hrs 24 mins █░░░░░░░░░░░░░░░░░░░░░░░   4.27 %
+Other       311 hrs 25 mins█████████████████░░░░░░░  70.82 %
+JavaScript  109 hrs 16 mins██████░░░░░░░░░░░░░░░░░░  24.85 %
+PowerShell  19 hrs 1 min   █░░░░░░░░░░░░░░░░░░░░░░░   4.33 %
 ```
 <!--END_SECTION:waka-->
